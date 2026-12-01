@@ -8,11 +8,11 @@
         "pinned": false,
         "src": {
             "name": "FusionClientInstaller.exe",
-            "sha256": "sha256-GQfVd6HgzhiaC4sEkFPVs/cnIlJ9v7NtSl2HMDzhCTU=",
+            "sha256": "sha256-sIO09mGyEJbx92xDBAdK2sBPKkFaK5kNgJyGe/x8QO0=",
             "type": "url",
             "url": "https://dl.appstreaming.autodesk.com/production/installers/Fusion%20Admin%20Install.exe"
         },
-        "version": "0.0.0"
+        "version": "2026.11.29"
     },
     "filmora-12": {
         "cargoLock": null,
@@ -52,7 +52,7 @@
         "passthru": null,
         "pinned": false,
         "src": {
-            "sha256": "sha256-IB3Xctk0+J2Ct3IdMBsd52wM2N7MhbgFPdxi5x/R9tE=",
+            "sha256": "sha256-ZB6oFgs2DSJxIYsdaAEIikfCkh1ZOvybak9sxss7Stc=",
             "type": "tarball",
             "url": "https://css-ig.net/bin/pinga.zip"
         },
@@ -66,7 +66,7 @@
         "passthru": null,
         "pinned": false,
         "src": {
-            "sha256": "sha256-wRgX7F8mIl+j/Rsq+8crdrEqiNEJorxUb6BEMG8VIJE=",
+            "sha256": "sha256-Tw2vIbj1LeoXqKnuxBjlf/+fz7pCTpKI0hlYid2BE44=",
             "type": "tarball",
             "url": "https://css-ig.net/bin/pingo.zip"
         },
@@ -101,6 +101,21 @@
             "url": "https://escapemotions1.b-cdn.net/products/rebelle/update/downloads/Rebelle_v8.4.1_Windows_64bit.exe"
         },
         "version": "8.4.1"
+    },
+    "synthv-2-pro": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "synthv-2-pro",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": "svstudio2-pro-setup-2.3.0.exe",
+            "sha256": "sha256-vRQ2S79bbXZL+EMYoaGn3WK5sOEjHPiIb6qyhWk0oig=",
+            "type": "url",
+            "url": "https://authr3.dreamtonics.com/api/v1/update/get_public_download_url?product_name=Synthesizer%20V%20Studio%202%20Pro&platform=windows&version_name=2.3.0"
+        },
+        "version": "2.3.0"
     },
     "webview2": {
         "cargoLock": null,

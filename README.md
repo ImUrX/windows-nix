@@ -109,6 +109,7 @@ This overlay provides the following packages:
 - `rebelle-7`
 - `rebelle7`
 - `rebelle8`
+- `synthv-2-pro`
 - `xwintab`
 
 [binary-cache]: https://app.cachix.org/cache/nix-community

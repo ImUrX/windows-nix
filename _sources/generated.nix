@@ -9,11 +9,11 @@
 {
   autodesk-fusion = {
     pname = "autodesk-fusion";
-    version = "0.0.0";
+    version = "2026.11.29";
     src = fetchurl {
       url = "https://dl.appstreaming.autodesk.com/production/installers/Fusion%20Admin%20Install.exe";
       name = "FusionClientInstaller.exe";
-      sha256 = "sha256-GQfVd6HgzhiaC4sEkFPVs/cnIlJ9v7NtSl2HMDzhCTU=";
+      sha256 = "sha256-sIO09mGyEJbx92xDBAdK2sBPKkFaK5kNgJyGe/x8QO0=";
     };
   };
   filmora-12 = {
@@ -37,7 +37,7 @@
     version = "1.00";
     src = fetchzip {
       url = "https://css-ig.net/bin/pinga.zip";
-      sha256 = "sha256-IB3Xctk0+J2Ct3IdMBsd52wM2N7MhbgFPdxi5x/R9tE=";
+      sha256 = "sha256-ZB6oFgs2DSJxIYsdaAEIikfCkh1ZOvybak9sxss7Stc=";
     };
   };
   pingo = {
@@ -45,7 +45,7 @@
     version = "1.29";
     src = fetchzip {
       url = "https://css-ig.net/bin/pingo.zip";
-      sha256 = "sha256-wRgX7F8mIl+j/Rsq+8crdrEqiNEJorxUb6BEMG8VIJE=";
+      sha256 = "sha256-Tw2vIbj1LeoXqKnuxBjlf/+fz7pCTpKI0hlYid2BE44=";
     };
   };
   rebelle7 = {
@@ -62,6 +62,15 @@
     src = fetchurl {
       url = "https://escapemotions1.b-cdn.net/products/rebelle/update/downloads/Rebelle_v8.4.1_Windows_64bit.exe";
       sha256 = "sha256-30urWdfzD2wiwc+FkPfcCLCNVntoAqbzy16xmXLNbVM=";
+    };
+  };
+  synthv-2-pro = {
+    pname = "synthv-2-pro";
+    version = "2.3.0";
+    src = fetchurl {
+      url = "https://authr3.dreamtonics.com/api/v1/update/get_public_download_url?product_name=Synthesizer%20V%20Studio%202%20Pro&platform=windows&version_name=2.3.0";
+      name = "svstudio2-pro-setup-2.3.0.exe";
+      sha256 = "sha256-vRQ2S79bbXZL+EMYoaGn3WK5sOEjHPiIb6qyhWk0oig=";
     };
   };
   webview2 = {

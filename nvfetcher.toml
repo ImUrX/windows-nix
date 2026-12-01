@@ -1,7 +1,7 @@
 [autodesk-fusion]
 fetch.url = "https://dl.appstreaming.autodesk.com/production/installers/Fusion%20Admin%20Install.exe"
 fetch.force = true
-src.manual = "0.0.0"
+src.cmd = '''curl -fsSI "https://dl.appstreaming.autodesk.com/production/installers/Fusion%20Admin%20Install.exe" | tr -d '\r' | sed -nE 's/^Last-Modified:[[:space:]]*(.*)$/\1/p' | xargs -r -I{} date -u -d "{}" +%Y.%m.%d | head -n1'''
 url.name = "FusionClientInstaller.exe"
 
 [filmora-12]
@@ -35,6 +35,12 @@ fetch.url = "https://escapemotions1.b-cdn.net/products/rebelle/update/downloads/
 fetch.force = true
 src.webpage = "https://www.escapemotions.com/products/rebelle/download.php"
 src.regex = "(8\\.\\d\\.\\d)"
+
+[synthv-2-pro]
+fetch.url = "https://authr3.dreamtonics.com/api/v1/update/get_public_download_url?product_name=Synthesizer%20V%20Studio%202%20Pro&platform=windows&version_name=$ver"
+fetch.force = true
+url.name = "svstudio2-pro-setup-$ver.exe"
+src.cmd = '''curl -fsSI "https://authr3.dreamtonics.com/api/v1/update/get_public_download_url?product_name=Synthesizer%20V%20Studio%202%20Pro&platform=windows&version_name=latest" | sed -nE 's#^location: .*svstudio2-pro-setup[-_]([0-9]+\.[0-9]+\.[0-9]+).*#\1#Ip' | head -n1'''
 
 [webview2]
 fetch.url = "https://go.microsoft.com/fwlink/?linkid=2124701"
