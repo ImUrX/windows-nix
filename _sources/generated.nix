@@ -37,7 +37,7 @@
     version = "1.00";
     src = fetchzip {
       url = "https://css-ig.net/bin/pinga.zip";
-      sha256 = "sha256-ZB6oFgs2DSJxIYsdaAEIikfCkh1ZOvybak9sxss7Stc=";
+      sha256 = "sha256-kn05mhRg0KeSXQShInmfWp9adKBPExEHkWV7xEQ1rZk=";
     };
   };
   pingo = {
@@ -45,7 +45,7 @@
     version = "1.29";
     src = fetchzip {
       url = "https://css-ig.net/bin/pingo.zip";
-      sha256 = "sha256-Tw2vIbj1LeoXqKnuxBjlf/+fz7pCTpKI0hlYid2BE44=";
+      sha256 = "sha256-eBeO5xEK0wDqvRUwE2TM27u9z7DPsxlkYiDz+6WRiN4=";
     };
   };
   rebelle7 = {
