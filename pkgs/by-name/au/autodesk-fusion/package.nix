@@ -170,7 +170,7 @@ mkWindowsAppNoCC rec {
   desktopItems = [
     (makeDesktopItem {
       name = pname;
-      exec = pname;
+      exec = "${pname} %f";
       icon = pname;
       desktopName = "Autodesk Fusion";
       genericName = "CAD Application";
@@ -178,6 +178,10 @@ mkWindowsAppNoCC rec {
       categories = [
         "Engineering"
         "Graphics"
+      ];
+      mimeTypes = [
+        "application/x-extension-f3d"
+        "application/x-extension-f3z"
       ];
     })
     (makeDesktopItem {

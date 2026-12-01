@@ -99,11 +99,12 @@ mkWindowsAppNoCC rec {
   desktopItems = [
     (makeDesktopItem {
       name = pname;
-      exec = pname;
+      exec = "${pname} %f";
       icon = pname;
       desktopName = "Rebelle ${major}";
       genericName = "Digital Painting";
       categories = [ "Graphics" ];
+      mimeTypes = [ "application/x-extension-reb" ];
     })
   ];
 

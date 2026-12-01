@@ -3,7 +3,9 @@
   mkWindowsAppNoCC,
   wineWow64Packages,
   makeDesktopItem,
+  makeDesktopIcon,
   copyDesktopItems,
+  copyDesktopIcons,
   winSources,
   webview2 ? winSources.webview2,
 }:
@@ -35,6 +37,7 @@ mkWindowsAppNoCC rec {
 
   nativeBuildInputs = [
     copyDesktopItems
+    copyDesktopIcons
   ];
 
   # This code will become part of the launcher script.
@@ -100,16 +103,25 @@ mkWindowsAppNoCC rec {
   desktopItems = [
     (makeDesktopItem {
       name = pname;
-      exec = pname;
+      exec = "${pname} %u";
+      icon = pname;
       desktopName = "Synthesizer V Studio 2 Pro";
       genericName = "Singing Voice Synthesis";
       categories = [
         "AudioVideo"
         "Audio"
       ];
-      mimeTypes = [ "x-scheme-handler/dreamtonics-svstudio2" ];
+      mimeTypes = [
+        "x-scheme-handler/dreamtonics-svstudio2"
+        "application/x-extension-svp"
+      ];
     })
   ];
+
+  desktopIcon = makeDesktopIcon {
+    name = pname;
+    src = ./icon.png;
+  };
 
   meta = with lib; {
     description = "Singing voice synthesis software and VST3 host for virtual singers.";

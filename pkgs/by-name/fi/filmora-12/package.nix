@@ -92,11 +92,12 @@ mkWindowsAppNoCC rec {
   desktopItems = [
     (makeDesktopItem {
       name = pname;
-      exec = pname;
+      exec = "${pname} %f";
       icon = pname;
       desktopName = "Wondershare Filmora 12";
       genericName = "Video Editor";
       categories = [ "Graphics" ];
+      mimeTypes = [ "application/x-extension-wfp" ];
     })
   ];
 
