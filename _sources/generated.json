@@ -52,7 +52,7 @@
         "passthru": null,
         "pinned": false,
         "src": {
-            "sha256": "sha256-ZB6oFgs2DSJxIYsdaAEIikfCkh1ZOvybak9sxss7Stc=",
+            "sha256": "sha256-kn05mhRg0KeSXQShInmfWp9adKBPExEHkWV7xEQ1rZk=",
             "type": "tarball",
             "url": "https://css-ig.net/bin/pinga.zip"
         },
@@ -66,7 +66,7 @@
         "passthru": null,
         "pinned": false,
         "src": {
-            "sha256": "sha256-Tw2vIbj1LeoXqKnuxBjlf/+fz7pCTpKI0hlYid2BE44=",
+            "sha256": "sha256-eBeO5xEK0wDqvRUwE2TM27u9z7DPsxlkYiDz+6WRiN4=",
             "type": "tarball",
             "url": "https://css-ig.net/bin/pingo.zip"
         },
