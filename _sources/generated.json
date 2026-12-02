@@ -52,11 +52,11 @@
         "passthru": null,
         "pinned": false,
         "src": {
-            "sha256": "sha256-kn05mhRg0KeSXQShInmfWp9adKBPExEHkWV7xEQ1rZk=",
+            "sha256": "sha256-MLGlhua9tFHWHFJTZBnMJH8WMEv+J8OPE05zn09OycE=",
             "type": "tarball",
             "url": "https://css-ig.net/bin/pinga.zip"
         },
-        "version": "1.00"
+        "version": "1.01"
     },
     "pingo": {
         "cargoLock": null,
@@ -110,12 +110,12 @@
         "passthru": null,
         "pinned": false,
         "src": {
-            "name": "svstudio2-pro-setup-2.3.0.exe",
-            "sha256": "sha256-vRQ2S79bbXZL+EMYoaGn3WK5sOEjHPiIb6qyhWk0oig=",
+            "name": "svstudio2-pro-setup-2.3.1.exe",
+            "sha256": "sha256-Z+d1UTEqIo/Eou7oeV2uOLOzXSi0TSC4xDkUOuq+gBU=",
             "type": "url",
-            "url": "https://authr3.dreamtonics.com/api/v1/update/get_public_download_url?product_name=Synthesizer%20V%20Studio%202%20Pro&platform=windows&version_name=2.3.0"
+            "url": "https://authr3.dreamtonics.com/api/v1/update/get_public_download_url?product_name=Synthesizer%20V%20Studio%202%20Pro&platform=windows&version_name=2.3.1"
         },
-        "version": "2.3.0"
+        "version": "2.3.1"
     },
     "webview2": {
         "cargoLock": null,
