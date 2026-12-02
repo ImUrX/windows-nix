@@ -34,10 +34,10 @@
   };
   pinga = {
     pname = "pinga";
-    version = "1.00";
+    version = "1.01";
     src = fetchzip {
       url = "https://css-ig.net/bin/pinga.zip";
-      sha256 = "sha256-kn05mhRg0KeSXQShInmfWp9adKBPExEHkWV7xEQ1rZk=";
+      sha256 = "sha256-MLGlhua9tFHWHFJTZBnMJH8WMEv+J8OPE05zn09OycE=";
     };
   };
   pingo = {
@@ -66,11 +66,11 @@
   };
   synthv-2-pro = {
     pname = "synthv-2-pro";
-    version = "2.3.0";
+    version = "2.3.1";
     src = fetchurl {
-      url = "https://authr3.dreamtonics.com/api/v1/update/get_public_download_url?product_name=Synthesizer%20V%20Studio%202%20Pro&platform=windows&version_name=2.3.0";
-      name = "svstudio2-pro-setup-2.3.0.exe";
-      sha256 = "sha256-vRQ2S79bbXZL+EMYoaGn3WK5sOEjHPiIb6qyhWk0oig=";
+      url = "https://authr3.dreamtonics.com/api/v1/update/get_public_download_url?product_name=Synthesizer%20V%20Studio%202%20Pro&platform=windows&version_name=2.3.1";
+      name = "svstudio2-pro-setup-2.3.1.exe";
+      sha256 = "sha256-Z+d1UTEqIo/Eou7oeV2uOLOzXSi0TSC4xDkUOuq+gBU=";
     };
   };
   webview2 = {
