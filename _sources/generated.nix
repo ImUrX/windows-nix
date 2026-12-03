@@ -79,7 +79,7 @@
     src = fetchurl {
       url = "https://go.microsoft.com/fwlink/?linkid=2124701";
       name = "MicrosoftEdgeWebView2RuntimeInstallerX64.exe";
-      sha256 = "sha256-RXadZoCallIFD4qRq1MpiBtlzEEj/nxzOEHe7775G/Y=";
+      sha256 = "sha256-5baHxqwoaR5NNn8vaX5wLzh8rH1Bw+rLKKga8WYa2Bs=";
     };
   };
   wine-mono = {
