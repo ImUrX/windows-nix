@@ -10,11 +10,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795786910,
-        "narHash": "sha256-ez199knBd3PisCiA/rD8A8DiPcc2wCnrWGtYO27Kfps=",
+        "lastModified": 1796391827,
+        "narHash": "sha256-yDXg602UrOYVJs4Rvk5dA05obykL5hLlRLm8B6snSGM=",
         "owner": "emmanuelrosa",
         "repo": "erosanix",
-        "rev": "2edef1a9bd43c6f80e87358010e3362e3e2c9640",
+        "rev": "c5bfce9560b9b172c77c9a0e5f09ca85cac80917",
         "type": "github"
       },
       "original": {
