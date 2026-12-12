@@ -96,11 +96,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-30urWdfzD2wiwc+FkPfcCLCNVntoAqbzy16xmXLNbVM=",
+            "sha256": "sha256-9MWDaPQf+s9pdhkW0SNkOU/MXRgp6dPBjfb04cLXixU=",
             "type": "url",
-            "url": "https://escapemotions1.b-cdn.net/products/rebelle/update/downloads/Rebelle_v8.4.1_Windows_64bit.exe"
+            "url": "https://escapemotions1.b-cdn.net/products/rebelle/update/downloads/Rebelle_v8.5.0_Windows_64bit.exe"
         },
-        "version": "8.4.1"
+        "version": "8.5.0"
     },
     "synthv-2-pro": {
         "cargoLock": null,
