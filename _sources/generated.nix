@@ -58,10 +58,10 @@
   };
   rebelle8 = {
     pname = "rebelle8";
-    version = "8.4.1";
+    version = "8.5.0";
     src = fetchurl {
-      url = "https://escapemotions1.b-cdn.net/products/rebelle/update/downloads/Rebelle_v8.4.1_Windows_64bit.exe";
-      sha256 = "sha256-30urWdfzD2wiwc+FkPfcCLCNVntoAqbzy16xmXLNbVM=";
+      url = "https://escapemotions1.b-cdn.net/products/rebelle/update/downloads/Rebelle_v8.5.0_Windows_64bit.exe";
+      sha256 = "sha256-9MWDaPQf+s9pdhkW0SNkOU/MXRgp6dPBjfb04cLXixU=";
     };
   };
   synthv-2-pro = {
