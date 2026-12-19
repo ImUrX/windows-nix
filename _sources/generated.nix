@@ -9,11 +9,11 @@
 {
   autodesk-fusion = {
     pname = "autodesk-fusion";
-    version = "2026.11.29";
+    version = "2026.12.17";
     src = fetchurl {
       url = "https://dl.appstreaming.autodesk.com/production/installers/Fusion%20Admin%20Install.exe";
       name = "FusionClientInstaller.exe";
-      sha256 = "sha256-sIO09mGyEJbx92xDBAdK2sBPKkFaK5kNgJyGe/x8QO0=";
+      sha256 = "sha256-RQDFQwzyopeByGXc/x8ET7xqM72rlNW6gISI0UfBcOY=";
     };
   };
   filmora-12 = {
@@ -79,7 +79,7 @@
     src = fetchurl {
       url = "https://go.microsoft.com/fwlink/?linkid=2124701";
       name = "MicrosoftEdgeWebView2RuntimeInstallerX64.exe";
-      sha256 = "sha256-AOnUuaH8JiOTI0CS9KpexWVHnK7SgB0t8BY0p0KWdOs=";
+      sha256 = "sha256-bMfCyLSyIKrB1ZOqgLG+xCWTPPxcV/KgFWQJ/BNYDgE=";
     };
   };
   wine-mono = {
