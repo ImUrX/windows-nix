@@ -38,11 +38,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-TXbM1X/QecXwABZ7DZ3vxiD0MxXvrHLr4FCPyWBib5A=",
+            "sha256": "sha256-jqDR83es1dBqi9MH/TzkhHVCrLZjUWbi+2kJnauysJ4=",
             "type": "url",
-            "url": "https://download.wondershare.com/cbs_down/filmora_64bit_16.2.1_full846.exe"
+            "url": "https://download.wondershare.com/cbs_down/filmora_64bit_16.2.11_full846.exe"
         },
-        "version": "16.2.1"
+        "version": "16.2.11"
     },
     "pinga": {
         "cargoLock": null,

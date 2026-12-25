@@ -26,10 +26,10 @@
   };
   filmora-16 = {
     pname = "filmora-16";
-    version = "16.2.1";
+    version = "16.2.11";
     src = fetchurl {
-      url = "https://download.wondershare.com/cbs_down/filmora_64bit_16.2.1_full846.exe";
-      sha256 = "sha256-TXbM1X/QecXwABZ7DZ3vxiD0MxXvrHLr4FCPyWBib5A=";
+      url = "https://download.wondershare.com/cbs_down/filmora_64bit_16.2.11_full846.exe";
+      sha256 = "sha256-jqDR83es1dBqi9MH/TzkhHVCrLZjUWbi+2kJnauysJ4=";
     };
   };
   pinga = {
