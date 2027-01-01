@@ -37,7 +37,7 @@
     version = "1.01";
     src = fetchzip {
       url = "https://css-ig.net/bin/pinga.zip";
-      sha256 = "sha256-MLGlhua9tFHWHFJTZBnMJH8WMEv+J8OPE05zn09OycE=";
+      sha256 = "sha256-w8sQdmG78xY9J076wRHuUyIhjCMvLhqCKsti0qsJ5AU=";
     };
   };
   pingo = {
